@@ -205,7 +205,6 @@ internal class Class79
 				if (Class10.smethod_28(long_) > TryNewVersion.int_1)
 				{
 					long_ = Class10.smethod_27();
-					new Thread(TryNewVersion.smethod_3).Start();
 				}
 			}
 			int num8;

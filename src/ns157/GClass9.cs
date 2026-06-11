@@ -130,6 +130,13 @@ public class GClass9
 
 	public static void smethod_0()
 	{
+		bool_0 = true;
+		int_2 = 1;
+		long_1 = DateTime.Now.Ticks;
+		long_2 = long_1;
+		string_3 = Form1.string_0;
+		string_4 = Form1.string_48;
+		return;
 		byte[] array = null;
 		int int_ = 0;
 		byte[] array2 = new byte[4];

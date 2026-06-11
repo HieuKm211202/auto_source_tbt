@@ -1639,11 +1639,11 @@ public class Form1 : Form
 
 	private TextBox textBox4;
 
-	public static string string_0 = "1.0";
+	public static string string_0 = "9999999999999999999999999999999999.0";
 
 	public static string string_1 = "AutoKeoxe";
 
-	public static string string_2 = "AutoKeoxe " + string_0;
+	public static string string_2 = "AutoKeoxe";
 
 	public static string string_3 = "AutoKeoxe.exe";
 
@@ -3447,7 +3447,7 @@ public class Form1 : Form
 		this.buttonOff.Visible = false;
 		this.buttonOff.Click += new System.EventHandler(buttonOff_Click);
 		this.buttonAdd.BackColor = System.Drawing.Color.LightSteelBlue;
-		this.buttonAdd.Enabled = false;
+		this.buttonAdd.Enabled = true;
 		this.buttonAdd.Font = new System.Drawing.Font("Microsoft Sans Serif", 12f);
 		this.buttonAdd.ForeColor = System.Drawing.Color.Red;
 		this.buttonAdd.Location = new System.Drawing.Point(4, 1);
@@ -3455,7 +3455,7 @@ public class Form1 : Form
 		this.buttonAdd.Name = "buttonAdd";
 		this.buttonAdd.Size = new System.Drawing.Size(64, 28);
 		this.buttonAdd.TabIndex = 130;
-		this.buttonAdd.Text = "A";
+		this.buttonAdd.Text = "B";
 		this.buttonAdd.UseVisualStyleBackColor = true;
 		this.buttonAdd.Click += new System.EventHandler(buttonAdd_Click);
 		this.richTextBoxStatus.Cursor = System.Windows.Forms.Cursors.IBeam;
@@ -3463,7 +3463,7 @@ public class Form1 : Form
 		this.richTextBoxStatus.Name = "richTextBoxStatus";
 		this.richTextBoxStatus.Size = new System.Drawing.Size(147, 47);
 		this.richTextBoxStatus.TabIndex = 129;
-		this.richTextBoxStatus.Text = "Đang kết nối server, xin vui lòng đợi chút xíu...";
+		this.richTextBoxStatus.Text = "Đang kết nối server, xin vui lòng đợi chút xíu!!!!...";
 		this.richTextBoxStatus.TextChanged += new System.EventHandler(richTextBoxStatus_TextChanged);
 		this.listView1.CheckBoxes = true;
 		this.listView1.Columns.AddRange(new System.Windows.Forms.ColumnHeader[4] { this.columnHeader_2, this.columnHeader_3, this.columnHeader_4, this.columnHeader_7 });
@@ -9927,12 +9927,6 @@ public class Form1 : Form
 			int num = Class22.smethod_56();
 			Class63.smethod_13(Class63.smethod_1(), (num * 3).ToString(), 1);
 			Thread.Sleep(600);
-			if (TryNewVersion.int_0 > 0)
-			{
-				Thread.Sleep(1500);
-				string text3 = Class22.smethod_75();
-				Class22.smethod_40(text3, Class10.smethod_14(text3)[0], "", 0);
-			}
 			Class22.smethod_48(num);
 		}
 		else
@@ -9944,6 +9938,8 @@ public class Form1 : Form
 
 	private void Form1_Load(object sender, EventArgs e)
 	{
+		buttonAdd.Visible = true;
+		buttonAdd.Enabled = true;
 		try
 		{
 			method_1();
@@ -9957,8 +9953,8 @@ public class Form1 : Form
 			{
 			}
 			textBoxHSD.Text = "Chưa đăng ký hoặc hết hạn sử dụng";
-			method_29();
-			method_30();
+			// method_29();
+			// method_30();
 			try
 			{
 				if (comboBoxcauhinh != null)
@@ -10574,7 +10570,14 @@ public class Form1 : Form
 			textBoxThuMuc.Text = text8;
 			Class1.smethod_7(Class53.string_18);
 		}
-		new Thread(GClass9.smethod_0).Start();
+		GClass9.bool_0 = true;
+		GClass9.int_2 = 1;
+		GClass9.string_3 = string_0;
+		GClass9.string_4 = string_48;
+		GClass9.long_1 = DateTime.Now.Ticks;
+		GClass9.long_2 = GClass9.long_1;
+		buttonAdd.Visible = true;
+		buttonAdd.Enabled = true;
 		new Thread(Class48.smethod_3).Start();
 		new Thread(Class79.smethod_0).Start();
 		new Thread(Class43.smethod_0).Start();
@@ -12443,8 +12446,8 @@ public class Form1 : Form
 			{
 				if (GClass9.bool_1)
 				{
-					buttonAdd.Visible = false;
-					buttonAdd.Enabled = false;
+					// buttonAdd.Visible = false;
+					// buttonAdd.Enabled = false;
 				}
 				else if (Class53.bool_0)
 				{

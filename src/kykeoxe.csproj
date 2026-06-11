@@ -11,6 +11,7 @@
     <LangVersion>14.0</LangVersion>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
     <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <GenerateResourceUsePreserializedResources>True</GenerateResourceUsePreserializedResources>
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationIcon>app.ico</ApplicationIcon>
@@ -23,6 +24,9 @@
     <EmbeddedResource Include="Tbtkeoxe.e.dll" LogicalName="Tbtkeoxe.e.dll" />
     <EmbeddedResource Include="Tbtkeoxe.import.dll" LogicalName="Tbtkeoxe.import.dll" />
     <EmbeddedResource Include="tbtkeoxe.Sign" LogicalName="tbtkeoxe.Sign" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Resources.Extensions" Version="4.6.0" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Management" />
