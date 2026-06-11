@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="ns101\Combo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns102\Dangky.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns109\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns110\GForm0.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns111\FormAchinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns112\FormAntivirus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns113\FormBanEvent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns114\FormChayBoss.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns115\FormChayMuaMauTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns116\FormClickNPC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns117\FormCompatibility.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns118\FormCuuSat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns119\FormDame.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns120\FormDoiMauBang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns121\FormDuongMon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns122\FormHaucanTuithuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns123\FormHuyenTinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns124\FormKhongCatdo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns125\FormLoaitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns126\FormLocdo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns127\FormLocdoTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns128\FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns129\FormLuomrac.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns130\FormMagic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns131\AuxiliaryMachineManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns132\FormMenuClick.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns133\FormNgamyBuff.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns134\FormNhiepTT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns135\FormPhimtat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns136\FormPhongKy1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns137\FormPT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns138\FormPushMoney.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns139\FormRaovat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns140\FormRauria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns141\FormSuado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns142\FormTangdiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns143\FormTapKet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns144\FormTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns145\FormThuocLag.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns146\FormThuocTocdoDanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns147\FormTienSkill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns148\NotificationPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns149\FormTutim.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns150\FormTuychon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns151\FormTuyenchien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns152\FormUutienNguHanh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns153\FormVideoHelp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns154\FormXaphuCT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns161\GClass13.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ns162\ThemXoaDanhsach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns163\TryNewVersion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns166\FormYesouOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ns167\GForm1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

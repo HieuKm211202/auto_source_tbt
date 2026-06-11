@@ -1,0 +1,91 @@
+using System;
+using System.Collections.Generic;
+using System.Net;
+
+namespace ns161;
+
+public class GClass13 : WebClient
+{
+	private class CookieStoreByHost
+	{
+		private Dictionary<string, string> cookiesByHost;
+
+		public string this[Uri uri_0]
+		{
+			get
+			{
+				if (cookiesByHost.TryGetValue(uri_0.Host, out var value))
+				{
+					return value;
+				}
+				return null;
+			}
+			set
+			{
+				cookiesByHost[uri_0.Host] = value;
+			}
+		}
+
+		public CookieStoreByHost()
+		{
+			cookiesByHost = new Dictionary<string, string>();
+		}
+	}
+
+	private CookieStoreByHost cookieStoreByHost_0;
+
+	public GClass13()
+	{
+		cookieStoreByHost_0 = new CookieStoreByHost();
+	}
+
+	protected override WebRequest GetWebRequest(Uri address)
+	{
+		WebRequest webRequest = base.GetWebRequest(address);
+		if (webRequest is HttpWebRequest)
+		{
+			string text = cookieStoreByHost_0[address];
+			if (text != null)
+			{
+				((HttpWebRequest)webRequest).Headers.Set("cookie", text);
+			}
+		}
+		return webRequest;
+	}
+
+	protected override WebResponse GetWebResponse(WebRequest request, IAsyncResult result)
+	{
+		WebResponse webResponse = base.GetWebResponse(request, result);
+		string[] values = webResponse.Headers.GetValues("Set-Cookie");
+		if (values != null && values.Length != 0)
+		{
+			string text = "";
+			string[] array = values;
+			string[] array2 = array;
+			foreach (string text2 in array2)
+			{
+				text += text2;
+			}
+			cookieStoreByHost_0[webResponse.ResponseUri] = text;
+		}
+		return webResponse;
+	}
+
+	protected override WebResponse GetWebResponse(WebRequest request)
+	{
+		WebResponse webResponse = base.GetWebResponse(request);
+		string[] values = webResponse.Headers.GetValues("Set-Cookie");
+		if (values != null && values.Length != 0)
+		{
+			string text = "";
+			string[] array = values;
+			string[] array2 = array;
+			foreach (string text2 in array2)
+			{
+				text += text2;
+			}
+			cookieStoreByHost_0[webResponse.ResponseUri] = text;
+		}
+		return webResponse;
+	}
+}

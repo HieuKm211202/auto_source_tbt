@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>tbtteam</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Tbtkeoxe.e.dll" />
+    <None Remove="Tbtkeoxe.import.dll" />
+    <None Remove="tbtkeoxe.Sign" />
+    <EmbeddedResource Include="Tbtkeoxe.e.dll" LogicalName="Tbtkeoxe.e.dll" />
+    <EmbeddedResource Include="Tbtkeoxe.import.dll" LogicalName="Tbtkeoxe.import.dll" />
+    <EmbeddedResource Include="tbtkeoxe.Sign" LogicalName="tbtkeoxe.Sign" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.ServiceProcess" />
+  </ItemGroup>
+</Project>
